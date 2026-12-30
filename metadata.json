@@ -1,0 +1,6 @@
+{
+  "name": "VESEL PARFUMS BD",
+  "description": "Every Scent, a Voyage. Inspired luxury fragrances across Azure Blue Sea, Marielle, and Ember Tide collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
